@@ -1,0 +1,52 @@
+#---------------------------------------------------
+# 1. IDE 和 OS 生成的文件 (Android Studio, IntelliJ, macOS)
+#---------------------------------------------------
+*.iml                 # IntelliJ/Android Studio 模块文件
+.gradle               # Gradle wrapper cache directory
+/local.properties     # 本地 SDK 路径等（不应提交）
+/.idea/               # IntelliJ/Android Studio 配置目录
+# 允许提交 .idea/codeStyles/ 目录下的文件，用于共享代码风格
+# 但通常忽略其余所有内容：
+/.idea/workspace.xml
+/.idea/libraries
+/.idea/caches
+/.idea/modules.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store             # macOS 操作系统文件
+/local.properties
+
+#---------------------------------------------------
+# 2. 编译输出和构建 Artifacts
+#---------------------------------------------------
+/build                # Gradle 生成的构建输出目录
+/captures             # Android Studio 性能分析捕获文件
+# 针对 Android 特定输出
+*.apk                 # 编译生成的 APK 文件
+*.aab                 # 编译生成的 Android App Bundle 文件
+# Maven/Gradle 依赖缓存
+/bin
+/out
+
+#---------------------------------------------------
+# 3. Native (C/C++) 构建输出
+#---------------------------------------------------
+.externalNativeBuild
+.cxx
+/cmake-build-debug
+/intermediates
+
+#---------------------------------------------------
+# 4. 调试和测试输出
+#---------------------------------------------------
+/coverage             # 代码覆盖率报告
+/lint-results         # Lint 检查结果
+/test-results         # 单元测试结果
+/jacoco               # JaCoCo 报告
+
+#---------------------------------------------------
+# 5. 其他文件
+#---------------------------------------------------
+# 签名文件（敏感信息，必须忽略）
+*.keystore
+*.jks
